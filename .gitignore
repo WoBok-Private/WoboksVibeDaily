@@ -6,3 +6,4 @@ server.err
 npm-debug.log*
 .DS_Store
 .idea
+.stentor/
